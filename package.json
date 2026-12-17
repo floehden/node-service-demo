@@ -1,6 +1,6 @@
 {
   "name": "node-service-demo",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A Node.js service with CI, hooks, a container image and docs from the start",
   "license": "MIT",
   "private": true,
