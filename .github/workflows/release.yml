@@ -33,7 +33,7 @@ jobs:
             echo "::error::Tag $TAG doesn't match package.json version $version"
             exit 1
           fi
-          grep -q "^## \[$version\]" CHANGELOG.md || { echo "::error::No section [$version] in CHANGELOG.md"; exit 1; }
+          scripts/release-notes.sh "$version" >/dev/null || { echo "::error::No section [$version] in CHANGELOG.md"; exit 1; }
           echo "version=$version" >> "$GITHUB_OUTPUT"
       - run: npm ci
       - run: npm test
@@ -80,5 +80,5 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           TAG: ${{ github.ref_name }}
         run: |
-          awk -v v="$VERSION" '/^## \[/ { found = index($0, "[" v "]") > 0; next } found' CHANGELOG.md > notes.md
+          scripts/release-notes.sh "$VERSION" > notes.md
           gh release create "$TAG" --title "$TAG" --notes-file notes.md --verify-tag
