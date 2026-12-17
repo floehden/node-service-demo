@@ -1,5 +1,5 @@
 {
-  "name": "project-template",
+  "name": "node-service-demo",
   "image": "mcr.microsoft.com/devcontainers/javascript-node:24",
   "features": {
     "ghcr.io/devcontainers/features/python:1": {},

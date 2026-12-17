@@ -5,13 +5,13 @@
 Every push to `main` builds and scans the image in CI. A tag `vX.Y.Z` publishes it:
 
 ```
-ghcr.io/template-owner/project-template:X.Y.Z
+ghcr.io/floehden/node-service-demo:X.Y.Z
 ```
 
 with a signed build provenance attestation. Check it before deploying:
 
 ```bash
-gh attestation verify oci://ghcr.io/template-owner/project-template:X.Y.Z --owner template-owner
+gh attestation verify oci://ghcr.io/floehden/node-service-demo:X.Y.Z --owner floehden
 ```
 
 The image runs as user 1000, has a `HEALTHCHECK`, a read-only root filesystem works, and it

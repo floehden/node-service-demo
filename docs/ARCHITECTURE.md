@@ -7,7 +7,7 @@ Replace this with your service's design. Keep it short and current; diagrams as 
 
 ```mermaid
 flowchart LR
-  client[Client] -->|HTTP| app[project-template]
+  client[Client] -->|HTTP| app[node-service-demo]
 ```
 
 ## Code

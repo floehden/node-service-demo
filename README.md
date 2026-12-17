@@ -1,25 +1,7 @@
-# project-template
+# node-service-demo
 
-[![CI](https://github.com/template-owner/project-template/actions/workflows/ci.yml/badge.svg)](https://github.com/template-owner/project-template/actions/workflows/ci.yml)
-[![Security scan](https://github.com/template-owner/project-template/actions/workflows/security.yml/badge.svg)](https://github.com/template-owner/project-template/actions/workflows/security.yml)
-
-<!-- template:start -->
-
-> **This is a template repository.** Create a project from it, then initialize it once:
->
-> ```bash
-> gh repo create my-org/my-api --template template-owner/project-template --private --clone
-> cd my-api
-> ./scripts/init.sh   # replaces the placeholders with my-org/my-api, then deletes itself
-> git commit -am "chore: initialize from template" && git push
-> ./scripts/setup.sh
-> ```
->
-> CI fails in a new repository until `init.sh` has run. GitHub copies files, not settings: set
-> up branch protection, required checks and secrets in the new repository (see
-> [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md#repository-settings)).
-
-<!-- template:end -->
+[![CI](https://github.com/floehden/node-service-demo/actions/workflows/ci.yml/badge.svg)](https://github.com/floehden/node-service-demo/actions/workflows/ci.yml)
+[![Security scan](https://github.com/floehden/node-service-demo/actions/workflows/security.yml/badge.svg)](https://github.com/floehden/node-service-demo/actions/workflows/security.yml)
 
 A Node.js HTTP service. Describe here what it does and who uses it.
 
